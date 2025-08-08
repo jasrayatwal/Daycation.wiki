@@ -1,1 +1,1 @@
-Welcome to the capstone wiki!
+[text](url)

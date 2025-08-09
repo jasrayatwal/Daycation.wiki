@@ -11,6 +11,12 @@
 - Users should be able to remove an activity from a trip.  
 - Users should be able to reorder activities for a trip.  
 
+## Budget Items
+- Users should be able to view all budget items for a trip.
+- Users should be able to add a budget item to a trip.
+- Users should be able to update a budget item for a trip.
+- Users should be able to delete a budget item from a trip.
+
 ## Spots
 - Users should be able to view all saved spots.  
 - Users should be able to add a spot (with optional location, notes, and rating).  
